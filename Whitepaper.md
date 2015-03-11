@@ -25,4 +25,7 @@ Interpretation is a kind of attention/perception, that is exploration of the env
   * Varying textual context preceding the sentence
   * Varying incentives and instructions (see biases evolve with training)
 
-### Development
+### Development planning
+
+* 0.1.0: first usable version, with single-task sentence suggestion, repetition, mothertongue support and language detection for all inputs
+* 0.2.0: 
