@@ -4,8 +4,6 @@
 
 In short: **"What sense is made of what, and what follows from that at large scale."**
 
-### Question breakout
-
 Interpretation is a kind of attention/perception, that is exploration of the environment. It's a process of exploring information (through educated attention) and putting it to use in the current task. This in turn involves, to name a few, and at different levels:
 
 * Interactions: relating to people involves several tasks; e.g. trying to look good to someone (based on what you believe that someone thinks) is a task that will influence how you perceive what they say. Meaning is a shared property that exists from the interaction.
@@ -18,7 +16,7 @@ Interpretation is a kind of attention/perception, that is exploration of the env
 
 **General goal:** explore some interpretation effects, at the single and cumulative levels, in tasks involving sentence repetition or reformulation. Generally speaking, we'll explore from the bottom-up complexity-wise.
 
-**Measures:**
+**Measures**
 * Effect of different low-level cognitive biases on a given sentence repetition task. Features we'll examine:
   * Word complexity and features (age of acquisition, number of letters, ...; absolute value as well as with respect to sentence average)
   * Grammatical complexity (measured as tree depth)
