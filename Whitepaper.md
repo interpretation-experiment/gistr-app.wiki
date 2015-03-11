@@ -8,7 +8,7 @@ In short: **"What sense is made of what, and what follows from that at large sca
 
 Interpretation is a kind of attention/perception, that is exploration of the environment. It's a process of exploring information (through educated attention) and putting it to use in the current task. This in turn involves, to name a few, and at different levels:
 
-* Interactions: relating to people involves several tasks; e.g. trying to look good to someone (based on what you believe that someone thinks) is a task that will influence how you perceive what they say.
+* Interactions: relating to people involves several tasks; e.g. trying to look good to someone (based on what you believe that someone thinks) is a task that will influence how you perceive what they say. Meaning is a shared property that exists from the interaction.
 * Cognitive biases in general: for some tasks we easily make recurrent mistakes (see e.g. [Kahneman & Tversky, 1996](http://psy2.ucsd.edu/~mckenzie/KahnemanTversky1996PsychRev.pdf) [not-read]), because of low-level processes involved in the task.
 * Metaphors: reasoning and idea-association is closely related to basic metaphors that permeate everyday language (like 'up' is 'more', 'later' is 'forward', etc.).
 
