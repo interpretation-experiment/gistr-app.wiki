@@ -1,6 +1,8 @@
 # Whitepaper
 
-**General question :** the study of interpretation in particular contexts, and the effects it has on global scale. How (linguistic) information is interpreted, that is made sense of, by people. In short: **"What sense is made of what, and what follows from that at large scale."**
+**General question :** the study of interpretation in particular contexts, and the effects it has at the global scale. How (linguistic) information is interpreted, that is, made sense of by people.
+
+In short: **"What sense is made of what, and what follows from that at large scale."**
 
 ### Question breakout
 
