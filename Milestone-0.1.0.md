@@ -30,12 +30,12 @@ The sentences presented to the user are randomly selected in a two-step process.
 The data we collect consists in trees of sentences that users successively read and rewrote (in the single read-write task). A sentence looks like this (irrelevant metadata is stripped out):
 ```json
 {
-    "id": 6, 
-    "created": "2015-03-02T14:25:34.141145Z", 
-    "profile": "3", 
-    "parent": null, 
-    "children": [12, 15, 20, 42], 
-    "text": "Whereas sensations are private and individual, representations are public and social.", 
+    "id": 6,
+    "created": "2015-03-02T14:25:34.141145Z",
+    "profile": 3,
+    "parent": null,
+    "children": [12, 15, 20, 42],
+    "text": "Whereas sensations are private and individual, representations are public and social.",
     "language": "english"
 }
 ```
@@ -45,7 +45,7 @@ And the corresponding tree looks like this (irrelevant metadata stripped out):
 {
     "id": 4,
     "sentences": [6, 12, 15, 20, 42, 45],
-    "profiles": [3, 1, 6, 7, 10, 12], 
+    "profiles": [3, 1, 6, 7, 10, 12],
     "network_edges": [
         { "source": 6, "target": 12 },
         { "source": 6, "target": 15 },
@@ -56,6 +56,6 @@ And the corresponding tree looks like this (irrelevant metadata stripped out):
 }
 ```
 
-### Questions
-
 ### Orders of magnitude
+
+### Questions
