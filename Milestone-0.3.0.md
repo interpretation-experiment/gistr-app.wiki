@@ -1,0 +1,14 @@
+# Milestone 0.3.0
+
+## Application
+
+This is the first version we can put to test on a serious sample. Main changes are:
+
+* Read/write timings are proportional to the number of words in the sentence
+* Reformulation streaks stop every `c` reformulations to tell the user they can suggest a new sentence
+* Sentence selection is implemented:
+  * Full trees are not suggested any more
+  * Trees are grown so as to have few root branches (e.g. 5), then only linear growth of a given length (e.g. 10)
+* Tree visualization is implemented:
+  * Users can explore the trees they suggested, and the trees they participated in
+  * Staff can explore everythin
