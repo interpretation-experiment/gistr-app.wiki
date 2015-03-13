@@ -114,3 +114,12 @@ and the number `Tu` of user-suggested trees we fill is
 * If users really play and start suggesting to their full possibilities, and we want 300 of our own trees to be filled, i.e. `T = 300`, then `(4)` gives us `ur = (t/u + b) * r*t / (t - 300)`. With `t = 500`, we have `ur = 600`, i.e. 30 user days: **we need a month to fill our 300 trees**, and (from `(5)`) **we get an additional 1200 full user trees**.
 
 ### Questions for the data
+
+* We can immediately apply the Memetracker/BrainsCopyPaste machinery:
+  * evolution of features when words are replaced during a reformulation,
+  * substitutability of features to disappearance/substitution
+  * substitutability of features to appearance/target-of-substitution (Jean-Philippe's idea)
+* Long-term evolution of sentence features (grammatical complexity as syntactical tree depth, ...) and averaged word features in sentences taken as bags of words
+* With manual coding on our chosen sentences, examine:
+  * Evolution of sentence plausibility (which could happen by conversion from non-plausible to plausible, or disappearance of non-plausible elements, ...)
+  * Evolution of known reasoning fallacies (created, maintained, corrected, or lost)
