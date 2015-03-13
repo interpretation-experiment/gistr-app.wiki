@@ -60,9 +60,9 @@ And the corresponding tree looks like this (irrelevant metadata stripped out):
 
 Goals to maximize:
 * `r` the number of reformulations per tree we want
-* `t` the number of trees created by us experimentalists
 
 Variables:
+* `t` the number of trees created by us experimentalists
 * `y` the number of trees suggested by users with paid credits (i.e. not the free ones they have at the beginning), which should be able to grow without limit
 
 Costs:
