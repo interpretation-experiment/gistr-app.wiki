@@ -106,7 +106,7 @@ and the number `Tu` of user-suggested trees we fill is
 **Paid case:**
 * With 50 users each paid for 1 hour at 7€/h, at about 2 reformulations per minute and no suggestions at all (i.e. 120 reformulations/user), with a goal of 20 reformulations per tree
 * **Total cost is 350€**
-* We get 300 trees with 20 reformulations per tree
+* We get **300 trees** with 20 reformulations per tree
 
 **Non-paid case, i.e. users that keep playing:**
 * With 50 users each doing 20 reformulations per day, initial credit at 2, with a goal of 20 reformulations per tree
