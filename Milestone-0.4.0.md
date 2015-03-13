@@ -1,0 +1,11 @@
+# Milestone 0.4.0
+
+## Application
+
+This update focuses on user meta-information. It features:
+
+* Pretasks, that users must complete before starting to play (or to keep playing):
+  * A reading/writing speed test to adjust read/write time factors,
+  * A memory span test
+* Personality and social questionnaires, required to keep playing after a given time
+* UI to set email, change and reset password
