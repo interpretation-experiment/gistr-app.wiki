@@ -27,6 +27,8 @@ The sentences presented to the user are randomly selected in a two-step process.
 
 ### Examples
 
+[fix] do schematic drawings of how the sentences flow
+
 The data we collect consists in trees of sentences that users successively read and rewrote (in the single read-write task). A sentence looks like this (irrelevant metadata is stripped out):
 ```json
 {
@@ -57,6 +59,8 @@ And the corresponding tree looks like this (irrelevant metadata stripped out):
 ```
 
 ### Formally
+
+[fix] what do we maximize (`t`? `r`? `t+y`?)? There's also a time component because we want full trees early on.
 
 Goals to maximize:
 * `r` the number of reformulations per tree we want
