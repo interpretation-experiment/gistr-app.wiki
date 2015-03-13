@@ -2,5 +2,8 @@
 
 Version numbers for both gistr (frontend) and spreadr (backend) follow the [semver](http://semver.org/) standard to track how the two talk to each other. The version numbers below are those of gistr (the app running in the browser):
 
-* [[0.2.0|Milestone 0.2.0]]: ?
+* [[0.5.0|Milestone 0.5.0]]: multiple tasks
+* [[0.4.0|Milestone 0.4.0]]: user questionnaires, pretasks, and authentication management
+* [[0.3.0|Milestone 0.3.0]]: first usable version to put to test on a small sample: single-task with tree viz
+* [[0.2.0|Milestone 0.2.0]]: engineering update for code quality
 * [[0.1.0|Milestone 0.1.0]]: first usable version
