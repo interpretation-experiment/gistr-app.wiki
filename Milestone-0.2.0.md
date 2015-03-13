@@ -1,5 +1,7 @@
 # Milestone 0.2.0
 
+## Application
+
 Essentially an engineering update, with background changes in code organization. This keeps the code clean and easy to evolve in the future.
 
 * Rework controllers and routers, streamlining templates by leveraging:
