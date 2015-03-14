@@ -2,7 +2,7 @@
 
 ## Application
 
-This update focuses on diversification of tasks. It features:
+This release focuses on diversification of tasks. It features:
 
 * Rework of the /play screen to modularize tasks,
 * New tasks:
