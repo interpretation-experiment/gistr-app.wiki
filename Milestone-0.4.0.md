@@ -2,7 +2,7 @@
 
 ## Application
 
-This update focuses on user meta-information. It features:
+This release focuses on user meta-information. It features:
 
 * Pretasks, that users must complete before starting to play (or to keep playing):
   * A reading/writing speed test to adjust read/write time factors,
