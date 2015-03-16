@@ -5,7 +5,7 @@
 Essentially an engineering update, with background changes in code organization. This keeps the code clean, up to date with the libraries used, and easy to evolve in the future.
 
 * [x] Upgrade to ember-cli 0.2.0
-* [ ] Move to a [modern component suite](https://softlayer.github.io/sl-ember-components/)
+* [x] Move to a [sl-ember-components](https://softlayer.github.io/sl-ember-components/)
 * [ ] Rework controllers and routers, streamlining templates by leveraging:
   * [ ] [computed properties](http://emberjs.com/api/#method_computed)
   * [ ] [activate-deactivate events](http://emberjs.com/blog/2014/12/08/ember-1-9-0-released.html#toc_activate-and-deactivate-events)
