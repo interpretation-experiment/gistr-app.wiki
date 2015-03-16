@@ -4,7 +4,7 @@
 
 Essentially an engineering update, with background changes in code organization. This keeps the code clean, up to date with the libraries used, and easy to evolve in the future.
 
-* [ ] Upgrade to ember-cli 0.2.0
+* [x] Upgrade to ember-cli 0.2.0
 * [ ] Move to a [modern component suite](https://softlayer.github.io/sl-ember-components/)
 * [ ] Rework controllers and routers, streamlining templates by leveraging:
   * [ ] [computed properties](http://emberjs.com/api/#method_computed)
