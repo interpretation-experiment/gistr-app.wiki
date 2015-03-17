@@ -11,7 +11,7 @@ Essentially an engineering update, with background changes in code organization.
   * [x] [chained else blocks](http://emberjs.com/blog/2015/02/07/ember-1-10-0-released.html#toc_chained-else-blocks)
   * [ ] [dependency injection and service lookup](http://emberjs.com/guides/understanding-ember/dependency-injection-and-service-lookup/)
   * [ ] [computed properties](http://emberjs.com/api/#method_computed)
-  * [ ] [ic-ajax](https://github.com/instructure/ic-ajax)
+  * [x] [ic-ajax](https://github.com/instructure/ic-ajax)
   * [x] [pnotify](http://sciactive.com/pnotify/#demos-simple) or [ember-cli-flash](https://github.com/poteto/ember-cli-flash)
   * [ ] [ember-can](https://github.com/minutebase/ember-can)
   * [ ] [ember-cli-async-button](https://github.com/dockyard/ember-cli-async-button)
