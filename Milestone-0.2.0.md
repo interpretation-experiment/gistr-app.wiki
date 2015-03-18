@@ -6,7 +6,7 @@ Essentially an engineering update, with background changes in code organization.
 
 * [x] Upgrade to ember-cli 0.2.0
 * [x] Move to a [sl-ember-components](https://softlayer.github.io/sl-ember-components/)
-* [ ] Rework controllers and routers, streamlining templates by leveraging:
+* [x] Rework controllers and routers, streamlining templates by leveraging:
   * [x] [activate-deactivate events](http://emberjs.com/blog/2014/12/08/ember-1-9-0-released.html#toc_activate-and-deactivate-events)
   * [x] [chained else blocks](http://emberjs.com/blog/2015/02/07/ember-1-10-0-released.html#toc_chained-else-blocks)
   * [x] [dependency injection and service lookup](http://emberjs.com/guides/understanding-ember/dependency-injection-and-service-lookup/)
@@ -15,5 +15,5 @@ Essentially an engineering update, with background changes in code organization.
   * [x] [pnotify](http://sciactive.com/pnotify/#demos-simple) or [ember-cli-flash](https://github.com/poteto/ember-cli-flash)
   * [x] [ember-can](https://github.com/minutebase/ember-can)
   * [x] [ember-cli-async-button](https://github.com/dockyard/ember-cli-async-button)
-  * [ ] Prepare for [component helper](http://emberjs.com/blog/2015/02/07/ember-1-10-0-released.html#toc_component-helper) with [block params](http://emberjs.com/blog/2015/02/07/ember-1-10-0-released.html#toc_block-params)
-* [ ] Regenerate base classes with the generators, to have the basic tests
+  * [x] Prepare for [component helper](http://emberjs.com/blog/2015/02/07/ember-1-10-0-released.html#toc_component-helper) with [block params](http://emberjs.com/blog/2015/02/07/ember-1-10-0-released.html#toc_block-params)
+* [x] Regenerate basic tests (jshint)
