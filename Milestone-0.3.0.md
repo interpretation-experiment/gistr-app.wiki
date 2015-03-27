@@ -4,7 +4,8 @@
 
 This is the first version we can put to test on a serious sample. Main changes are:
 
-* [ ] Read/write timings are proportional to the number of words in the sentence
+* [x] Task cleanup
+* [x] Read/write timings are proportional to the number of words in the sentence
 * [ ] Reformulation streaks stop every `c` reformulations to tell the user they can suggest a new sentence
 * [ ] Sentence selection is implemented:
   * [ ] Full trees are not suggested any more
