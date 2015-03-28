@@ -10,6 +10,6 @@ This is the first version we can put to test on a serious sample. Main changes a
 * [ ] Sentence selection is implemented:
   * [ ] Full trees are not suggested any more
   * [ ] Trees are grown so as to have few root branches (e.g. 5), then only linear growth of a given length (e.g. 10)
-* [ ] Tree visualization is implemented:
-  * [ ] Users can explore the trees they suggested, and the trees they participated in
-  * [ ] Staff can explore everything
+* [x] Tree visualization is started, and:
+  * [x] Users can explore the trees they suggested, and the trees they participated in
+  * [x] Staff can explore everything
