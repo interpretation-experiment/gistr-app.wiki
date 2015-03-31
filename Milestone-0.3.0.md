@@ -13,4 +13,5 @@ This is the first version we can put to test on a serious sample. Main changes a
   * [ ] Trees are grown so as to have few root branches (e.g. 5), then only linear growth of a given length (e.g. 10)
 * [x] Tree visualization is started, and:
   * [x] Users can explore the trees they suggested, and the trees they participated in
+  * [ ] Users don't have access to trees they haven't suggested or participated in
   * [x] Staff can explore everything
