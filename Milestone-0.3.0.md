@@ -4,9 +4,10 @@
 
 This is the first version we can put to test on a serious sample. Main changes are:
 
-* [x] Task cleanup
+* [x] Cleanup of the task text
 * [x] Read/write timings are proportional to the number of words in the sentence
 * [ ] Reformulation streaks stop every `c` reformulations to tell the user they can suggest a new sentence
+* [ ] Copy-paste is prevented by the UI
 * [ ] Sentence selection is implemented:
   * [ ] Full trees are not suggested any more
   * [ ] Trees are grown so as to have few root branches (e.g. 5), then only linear growth of a given length (e.g. 10)
