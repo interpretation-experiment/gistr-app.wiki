@@ -7,4 +7,4 @@ This release focuses on diversification of tasks. It features:
 * Rework of the /play screen to modularize tasks,
 * New tasks:
   * Variation of preceding text,
-  * Proximity rating between sentences (=spam control)
+  * Proximity rating between sentences (=spam control), pausing a tree until the last submission is validated
