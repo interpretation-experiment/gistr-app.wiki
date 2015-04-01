@@ -6,7 +6,7 @@ This is the first version we can put to test on a serious sample. Main changes a
 
 * [x] Cleanup of the task text
 * [x] Read/write timings are proportional to the number of words in the sentence
-* [ ] Reformulation streaks stop every `c` reformulations to tell the user they can suggest a new sentence
+* [x] Reformulation streaks stop every `c` reformulations to tell the user they can suggest a new sentence
 * [x] Copy-paste is prevented by the UI
 * [ ] Sentence selection is implemented:
   * [ ] Full trees are not suggested any more
