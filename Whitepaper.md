@@ -12,7 +12,7 @@ Interpretation is a kind of attention/perception, that is exploration of the env
 
 ## Experiment Breakout
 
-**General goal:** explore some interpretation effects, at the single and cumulative levels, in tasks involving sentence repetition or reformulation. We'll explore from the bottom-up, adding new measures and conditions as we go.
+**General goal:** explore some interpretation effects, at the single and cumulative levels, in tasks involving sentence repetition or reformulation. We'll explore from the bottom-up, adding new measures and conditions as we go. [FIXME] to avoid repetition, use longer sentences, or stories (Bartlett)
 
 To do this, we build an experiment where subjects repeatedly interpret and transform textual content in various situations and tasks. This can be:
 * Content we selected for the experiment
