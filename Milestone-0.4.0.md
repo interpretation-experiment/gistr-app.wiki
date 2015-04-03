@@ -2,7 +2,7 @@
 
 ## Application
 
-This release focuses on user meta-information. It features:
+This release focuses on task development and user meta-information. It features:
 
 * [ ] Distraction task between reading and writing
 * [ ] Pretasks, that users must complete before starting to play (or to keep playing):
