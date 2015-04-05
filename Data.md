@@ -2,40 +2,18 @@
 
 What the data currently looks like, what it affords us, and how to question it.
 
-## Examples
+## Questions for the data
 
-[FIXME] do schematic drawings of how the sentences flow
+* We can immediately apply the Memetracker/BrainsCopyPaste machinery:
+  * evolution of features when words are replaced during a reformulation,
+  * substitutability of features to disappearance/substitution
+  * substitutability of features to appearance/target-of-substitution (Jean-Philippe's idea)
+* Long-term evolution of sentence features (grammatical complexity as syntactical tree depth, ...) and averaged word features in sentences taken as bags of words
+* With manual coding on our chosen sentences, examine:
+  * Evolution of sentence plausibility (which could happen by conversion from non-plausible to plausible, or disappearance of non-plausible elements, ...)
+  * Evolution of known reasoning fallacies (created, maintained, corrected, or lost)
 
-The data we collect consists in trees of sentences that users successively read and rewrote (in the single read-write task). A sentence looks like this (irrelevant metadata is stripped out):
-```json
-{
-    "id": 6,
-    "created": "2015-03-02T14:25:34.141145Z",
-    "profile": 3,
-    "parent": null,
-    "children": [12, 15, 20, 42],
-    "text": "Whereas sensations are private and individual, representations are public and social.",
-    "language": "english"
-}
-```
-
-And the corresponding tree looks like this (irrelevant metadata stripped out):
-```json
-{
-    "id": 4,
-    "sentences": [6, 12, 15, 20, 42, 45],
-    "profiles": [3, 1, 6, 7, 10, 12],
-    "network_edges": [
-        { "source": 6, "target": 12 },
-        { "source": 6, "target": 15 },
-        { "source": 6, "target": 20 },
-        { "source": 6, "target": 42 },
-        { "source": 42, "target": 45 },
-    ]
-}
-```
-
-## Formally
+## Formal cost estimation
 
 Variables we want to control, maximizing one of them or an expression made of them:
 * `r` the number of reformulations per tree we want
@@ -78,7 +56,7 @@ and the number `Tu` of user-suggested trees we fill is
 (5) Tu = u*ur / r - T
 ```
 
-## Numerically
+### Numerically
 
 **Paid case:**
 * With 50 users each paid for 1 hour at 7€/h, at about 2 reformulations per minute and no suggestions at all (i.e. 120 reformulations/user), with a goal of 20 reformulations per tree
@@ -90,13 +68,33 @@ and the number `Tu` of user-suggested trees we fill is
 * If users don't suggest anything and keep playing, **we need 6 days to fill our 300 trees** (20 reformulations/tree)
 * If users really play and start suggesting to their full possibilities, and we want 300 of our own trees to be filled, i.e. `T = 300`, then `(4)` gives us `ur = (t/u + b) * r*t / (t - 300)`. With `t = 500`, we have `ur = 600`, i.e. 30 user days: **we need a month to fill our 300 trees**, and (from `(5)`) **we get an additional 1200 full user trees**.
 
-## Questions for the data
+## Concrete data examples
 
-* We can immediately apply the Memetracker/BrainsCopyPaste machinery:
-  * evolution of features when words are replaced during a reformulation,
-  * substitutability of features to disappearance/substitution
-  * substitutability of features to appearance/target-of-substitution (Jean-Philippe's idea)
-* Long-term evolution of sentence features (grammatical complexity as syntactical tree depth, ...) and averaged word features in sentences taken as bags of words
-* With manual coding on our chosen sentences, examine:
-  * Evolution of sentence plausibility (which could happen by conversion from non-plausible to plausible, or disappearance of non-plausible elements, ...)
-  * Evolution of known reasoning fallacies (created, maintained, corrected, or lost)
+The data we collect consists in trees of sentences that users successively read and rewrote (in the single read-write task). A sentence looks like this (irrelevant metadata is stripped out):
+```json
+{
+    "id": 6,
+    "created": "2015-03-02T14:25:34.141145Z",
+    "profile": 3,
+    "parent": null,
+    "children": [12, 15, 20, 42],
+    "text": "Whereas sensations are private and individual, representations are public and social.",
+    "language": "english"
+}
+```
+
+And the corresponding tree looks like this (irrelevant metadata stripped out):
+```json
+{
+    "id": 4,
+    "sentences": [6, 12, 15, 20, 42, 45],
+    "profiles": [3, 1, 6, 7, 10, 12],
+    "network_edges": [
+        { "source": 6, "target": 12 },
+        { "source": 6, "target": 15 },
+        { "source": 6, "target": 20 },
+        { "source": 6, "target": 42 },
+        { "source": 42, "target": 45 },
+    ]
+}
+```
