@@ -44,7 +44,14 @@ This line of thinking has greatly improved the way cognitive science analyzes co
 
 ### Social anthropology
 
-**Fill HERE**
+Adopting much of the "embodied" position w.r.t. representations, social anthropologist Tim Ingold criticizes Sperber's approach to cultural evolution on a number of points which can be summed up as follows:
+* Culture is not something that is *transmitted*, but something that one *grows into* ([Ingold, 1997](http://lchc.ucsd.edu/MCA/Paper/ingold/ingold1.htm)). Hence the driving force of cultural change is not how representations are transmitted, but how attention is educated. As such, cultural and natural evolution are one and the same process, and separating them into one taking place before the other ([Ingold, 2004](http://onlinelibrary.wiley.com/doi/10.1111/j.1469-8676.2004.tb00102.x/abstract)) only hinders the analysis ("Cultural differences, in short, are not added on to a substrate of biological universals; rather they are themselves biological").
+* Meaning (and therefore interpretation) is not a property of representations, it is what emerges from the individual's history with a particular representation; interpretation is how a piece of information is put to use in one's life.
+* An alternative to studying culture as an evolutionary process parallel to genetic evolution is to consider the whole ecosystem as a field of developmental systems ([Ingold, 1998](http://www.jstor.org/stable/25842543)).
+
+### Treatment
+
+Each of these disciplines would have many valuable criticisms addressing the shortcomings of how this study is currently conceptualized and planned. As explained above, the plan is to start from the Epidemiology of Representations approach and, if time allows, gradually incorporate criticism as it serves the purpose of explaining the collected data and refining the conditions. For instance, the embodied and social anthropology critique would prove useful in trying to develop conditions taking the context into account (which in turn would probably allow us to explain some noise).
 
 ## Experiment Breakout
 
