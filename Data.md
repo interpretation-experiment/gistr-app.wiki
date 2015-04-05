@@ -37,12 +37,8 @@ And the corresponding tree looks like this (irrelevant metadata stripped out):
 
 ## Formally
 
-[FIXME] what do we maximize (`t`? `r`? `t+y`?)? There's also a time component because we want full trees early on.
-
-Goals to maximize:
+Variables we want to control, maximizing one of them or an expression made of them:
 * `r` the number of reformulations per tree we want
-
-Variables:
 * `t` the number of trees created by us experimentalists
 * `y` the number of trees suggested by users with paid credits (i.e. not the free ones they have at the beginning), which should be able to grow without limit
 
@@ -62,18 +58,18 @@ The total work we get done is `W = u*ur`, and we have
 ```
 since demand created by the paid suggested trees (`y*r`) absorbs itself in the suggestion cost.
 
-If we consider that trees are removed (not suggested any more) once they reach `r` reformulations (which is not the case yet), the total demand `D`, that is work available, always verifies
+If we consider that trees are removed (not suggested any more) once they reach `r` reformulations, the total demand `D`, that is work available, always verifies
 ```
 (2) D <= r * (t + b*u)
 ```
 
-So the *proportion* `P` of not-yet-done (i.e. available) work is
+So the *proportion* `P` of not-yet-done (i.e. available) work is `D / W`, that is
 ```
 (3) P <= (r/ur) * (t/u + b) <= (t + r*b) / ur (since u >= r+1)
 ```
 which tends to zero if users keep playing.
 
-If users suggest all they can, `(3)` becomes an equality, and the number `T` of experimentalist trees we fill is `(1 - P) * t`, that is:
+If users suggest all they can, `(3)` becomes an equality, and the number `T` of experimentalist trees we fill is `(1 - P) * t`, that is
 ```
 (4) T = t * (1 - (r/ur) * (t/u + b))
 ```
