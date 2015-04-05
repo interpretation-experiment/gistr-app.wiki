@@ -1,34 +1,72 @@
 # Whitepaper
 
-**General question:** the study of interpretation in particular contexts, and the effects it has at the global scale. How (linguistic) information is interpreted, that is, made sense of by people.
+**General area:** the study of interpretation in particular contexts, and the effects it has at the global scale. How (linguistic) information is interpreted, that is, made sense of by people.
 
-In short: **"What sense is made of what, and what follows from that at large scale."**
+In short: **"What sense is made of what when, and what follows from that at large scale."**
 
-Interpretation is a kind of attention/perception, that is exploration of the environment. It's a process of exploring information (through educated attention) and putting it to use in the current task. This in turn involves, to name a few, and at different levels:
+Interpretation is a kind of attention/perception, that is exploration of an environment. It's a process of exploring information (through educated attention) and putting it to use in the current task. This involves many different processing levels, and is studied by several different disciplines. Here are a few examples of what is involved:
 
-* Interactions: relating to people involves several tasks; e.g. trying to look good to someone (based on what you believe that person thinks) is a task that will influence how you perceive what they say. Meaning seems to be most of the time ([FIXME] why most of the time?) a shared property that emerges from the interaction.
-* Cognitive biases in general: for some tasks we often make recurrent and predictable mistakes (see e.g. [Kahneman & Tversky, 1996](http://psy2.ucsd.edu/~mckenzie/KahnemanTversky1996PsychRev.pdf) [not-read]), because of low-level processes involved in the task.
-* Metaphors: reasoning and idea-association are closely related to basic metaphors that permeate everyday language (like 'up' is 'more', 'later' is 'forward', etc.).
+* Interactions: relating to people involves several tasks; e.g. trying to look good to someone (based on what you believe that person thinks) is a task that will influence how you perceive what they say. For social anthropologists, meaning is a shared property that emerges from the interaction.
+* Cognitive biases in general: for some tasks we often make recurrent and predictable mistakes (e.g. Word Frequency Effect [FIXME: ref], reasoning fallacies [FIXME: ref], implausibility correction? [FIXME: ref], gambling tasks [FIXME: ref], risk perception [[Kahneman & Tversky, 1996](http://psy2.ucsd.edu/~mckenzie/KahnemanTversky1996PsychRev.pdf)] [TODO: read]), because of low-level processes involved in the task.
+* Metaphors: reasoning and idea-association are closely related to basic metaphors that pervade everyday language (like 'more' is 'up', 'later' is 'forward', etc.).
+
+## State of the Art
+
+Up to now Epidemiology of Representations has focused on cultural bodily practices with long intergenerational lifecycles like
+* smoking [Claidière & Sperber, 2007],
+* bloodletting [Milton, Claidière, & Mercier, 2014],
+* paintings? [FIXME: ref],
+* religion? [FIXME: ref Baumard?]
+
+interfacing with studies of diachronic evolution of language on the way [Claidière, Smith, Kirby, & Fagot, 2014]. [TODO: read]
+
+Recently, practices with short intragenerational lifecycles like
+* music [MacCallum, Mauch, Burt, & Leroi, 2012], [TODO: read]
+* risk perception (abstracting away from individual variation) [Moussaïd, Brighton, & Gaissmaier, 2014 - yet unpublished],
+
+that have less to do with changes in bodily practice, and more with interpretation, have started to be studied. I aim to bring a new case in this area of short lifecycle opinion dynamics by studying the semantic evolution of short sentences and short stories in interpretation chains. What change takes place here is mainly due to interpretation and the reconstructional component of memory [FIXME: ref somewhat more recent than Bartlett, 1932] which, as mentioned above, involves many levels and is influenced by many factors. Therefore, after starting at the macro scale where individual variation and context details are abstracted out, I also aim to gradually move towards the meso scale, integrating more contextual and personal details and factors as I go along.
+
+Finally, even if it's not my main target, this study should also be of interest to the big data/Twitter/Facebook studies community, where well-controlled data is hard to come by (if you don't work for Facebook).
+
+## Criticisms of this approach
+
+Other disciplines work on this subject with different focuses and valuable criticisms. The three areas I roughly identify are:
+
+### Linguistics
+
+I'm not a linguist, and this study is obviously affected by linguitics-level effects that I don't know. I don't plan to address that apart from augmenting my basic knowledge of linguistic effects (by going to the LOT Summer School 2015, presenting my stuff, and asking around as much as I can).
+
+### Situated/embodied cognition
+
+Epidemiology of Representations rests of the fodorian idea of cognition where the brain is a storehouse of representations and everything happens in there. There has been a substantial move in philosophy of the mind from this position to a position positing the central role of environment. In a nutshell, cognition is an exploration of the environment (vs. a storing of representations of the environment) and as such cannot be considered out of its environment. Some philosophers go so far as to consider that the environment is part of the cognitive device.
+
+This line of thinking has greatly improved the way cognitive science approaches contextual/situational information and interaction, and has led to many experimental breaktroughs (mostly in perception, e.g. perception substitution devices [FIXME: ref], but also in the analysis of interaction [FIXME: ref]).
+
+**Fill HERE**
+
+### Social anthropology
+
+**Fill HERE**
 
 ## Experiment Breakout
 
-**General goal:** explore some interpretation effects, at the single and cumulative levels, in tasks involving sentence repetition or reformulation. We'll explore from the bottom-up, adding new measures and conditions as we go. [FIXME] to avoid repetition, use longer sentences, or stories (Bartlett)
+**General goal:** explore some interpretation effects, at the single and cumulative levels, in tasks involving sentence and story rewriting or reformulation. Interpretation involves many levels of complexity, so we start with the simplest possible condition (probably underspecified), and add new measures and conditions as we go to see if we can explain our noise.
 
-To do this, we build an experiment where subjects repeatedly interpret and transform textual content in various situations and tasks. This can be:
+To do this, we build an experiment where subjects repeatedly memorize and rewrite (i.e. interpret and reconstruct) textual content in various situations and tasks. This will be:
 * Content we selected for the experiment
 * Content newly suggested by the subjects
-* Content already interpreted and transformed by previous subjects; this leads to a kind of broken-telephone situation, where each piece of initial content gives rise to a tree of successive interpretations.
+* Content already interpreted and transformed by previous subjects; this lets us generate interpretation chains, with each piece of initial content generating a tree of successive interpretations.
 
-**Measures** ([TODO] add references to state-of-the-art)
-* Effect of different word- and sentence-level features on a given sentence repetition task. We'll see how features are transformed and how they cross-influence each other. Features we'll examine:
-  * Word complexity and features (age of acquisition, number of letters, ...; absolute value as well as with respect to sentence average),
-  * Grammatical complexity (measured as tree depth),
-  * Idea complexity and plausibility (manually coded),
-  * Presence of known reasoning fallacies (manually coded).
-* Modulation of these effects by context (location, ambient noise, hour of the day, number of people around) ([FIXME] naïve inclusion of context?),
-* Effect of task variation (though still repetition-like) on a given informational content, that is what biases are present for which task. Tasks we'll examine:
-  * Varying textual context preceding the sentence, examining the same features as above,
-  * Varying instructions and incentives pushing users to comply with the instructions (see biases evolve with training); this is the door to later inclusion of context and the study of meaning in social interaction.
+**Measures** [TODO: add references to state-of-the-art]
+* How many (and which) elements are maintained (manually coded)
+* LDA to see the evolution of subjects (either on each tree, or on the whole corpus)
+* Author categorization based on their LDA bias and element creation/loss. Correlations to demographic measures (age, gender, CSP).
+
+**Perspectives**
+* Effect of stimulus degradation, e.g. change of direction in the bias [FIXME: ref]
+* Effect of social proximity [Scherer & Cho, 2003; Binder, Scheufele, Brossard, & Gunther, 2011] [TODO: read]
+* Effect of emotional state [Kramer, Guillory, & Hancock, 2014] [TODO: read]
+* Effect of interaction setup/framing [FIXME: ref Kahneman for framing, other for interaction?]
 
 ## Development
 
