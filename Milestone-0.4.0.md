@@ -4,11 +4,11 @@
 
 This release focuses on task development and user meta-information. It features:
 
-* [ ] Distraction task between reading and writing
-* [ ] Pretasks, that users must complete before starting to play (or to keep playing):
-  * [ ] A reading/writing speed test with adjustment of read/write time factors,
-  * [ ] A memory span test
+* [ ] [#4](https://github.com/interpretation-experiment/gistr-app/issues/4) Distraction task between reading and writing
+* [ ] [#5](https://github.com/interpretation-experiment/gistr-app/issues/5) Pretasks, that users must complete before starting to play (or to keep playing):
+  * [ ] [#6](https://github.com/interpretation-experiment/gistr-app/issues/6) A reading/writing speed test with [#11](https://github.com/interpretation-experiment/gistr-app/issues/11) adjustment of read/write time factors,
+  * [ ] [#7](https://github.com/interpretation-experiment/gistr-app/issues/7) A memory span test
 * [ ] Questionnaires (required to keep playing after a given time)
-  * [ ] Demographics (age, gender, CSP)
-  * [ ] Personality?
-* [ ] UI to set email, change username, change and reset password
+  * [ ] [#8](https://github.com/interpretation-experiment/gistr-app/issues/8) Demographics (age, gender, CSP)
+  * [ ] [#9](https://github.com/interpretation-experiment/gistr-app/issues/9) Personality?
+* [ ] [#10](https://github.com/interpretation-experiment/gistr-app/issues/10) UI to set email, change username, change and reset password
