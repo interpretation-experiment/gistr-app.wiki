@@ -13,16 +13,16 @@ Interpretation is a kind of attention/perception, that is exploration of an envi
 ## State of the Art
 
 Up to now Epidemiology of Representations has focused on cultural bodily practices with long intergenerational lifecycles like
-* smoking [Claidière & Sperber, 2007],
-* bloodletting [Milton, Claidière, & Mercier, 2014],
-* paintings? [FIXME: ref],
-* religion? [FIXME: ref Baumard?]
+* smoking [[Claidière & Sperber, 2007](http://booksandjournals.brillonline.com/content/journals/10.1163/156853707x171829)],
+* bloodletting [[Milton, Claidière, & Mercier, 2015](http://papers.ssrn.com/sol3/papers.cfm?abstract_id=2560786)],
+* portraits [[Morin, 2013](http://www.ehbonline.org/article/S1090-5138(13)00005-6/abstract)],  [TODO: read]
+* religion [[Boyer, 2001](http://books.google.de/books?id=rhFQN0PkMJEC)] [TODO: read]
 
 interfacing with studies of diachronic evolution of language on the way [Claidière, Smith, Kirby, & Fagot, 2014]. [TODO: read]
 
 Recently, practices with short intragenerational lifecycles like
 * music [MacCallum, Mauch, Burt, & Leroi, 2012], [TODO: read]
-* risk perception (abstracting away from individual variation) [Moussaïd, Brighton, & Gaissmaier, 2014 - yet unpublished],
+* risk perception (abstracting away from individual variation) [Moussaïd, Brighton, & Gaissmaier, 2015 - in press], [TODO: read]
 
 that have less to do with changes in bodily practice, and more with interpretation, have started to be studied. I aim to bring a new case in this area of short lifecycle opinion dynamics by studying the semantic evolution of short sentences and short stories in interpretation chains. What change takes place here is mainly due to interpretation and the reconstructional component of memory [FIXME: ref somewhat more recent than Bartlett, 1932] which, as mentioned above, involves many levels and is influenced by many factors. Therefore, after starting at the macro scale where individual variation and context details are abstracted out, I also aim to gradually move towards the meso scale, integrating more contextual and personal details and factors as I go along.
 
@@ -34,13 +34,13 @@ Other disciplines work on this subject with different focuses and valuable criti
 
 ### Linguistics
 
-I'm not a linguist, and this study is obviously affected by linguitics-level effects that I don't know. I don't plan to address that apart from augmenting my basic knowledge of linguistic effects (by going to the LOT Summer School 2015, presenting my stuff, and asking around as much as I can).
+I'm not a linguist, and this study is obviously affected by linguistics-level effects that I don't know about. I don't plan to address that apart from augmenting my basic knowledge of linguistic effects by going to the LOT Summer School 2015, presenting my stuff at [Martin Hilpert's discussion group "Issues in language variation and change"](http://www.lotschool.nl/files/schools/2015_Summerschool_Leuven/course%20descriptions/RDG%20Martin%20Hilpert.php), and asking around as much as I can.
 
 ### Situated/embodied cognition
 
-Epidemiology of Representations rests of the fodorian idea of cognition where the brain is a storehouse of representations and everything happens in there. There has been a substantial move in philosophy of the mind from this position to a position positing the central role of environment. In a nutshell, cognition is an exploration of the environment (vs. a storing of representations of the environment) and as such cannot be considered out of its environment. Some philosophers go so far as to consider that the environment is part of the cognitive device.
+Epidemiology of Representations rests of the fodorian idea of cognition where the brain is a storehouse of representations and everything happens in there. There has been a substantial move in philosophy of the mind from this position to a position positing the central role of environment. In a nutshell, cognition is an exploration of the environment (vs. storing representations of the environment) and as such cannot be considered out of its environment. Some philosophers go so far as to consider that the environment is part of the cognitive device.
 
-This line of thinking has greatly improved the way cognitive science approaches contextual/situational information and interaction, and has led to many experimental breaktroughs (mostly in perception, e.g. perception substitution devices [FIXME: ref], but also in the analysis of interaction [FIXME: ref]).
+This line of thinking has greatly improved the way cognitive science approaches contextual/situational information and interaction, and has led to many experimental breakthroughs (mostly in perception, e.g. perception substitution devices [[O'Regan & Noë](http://journals.cambridge.org/action/displayAbstract?aid=125084)], but also in the analysis of interaction [FIXME: ref]).
 
 **Fill HERE**
 
