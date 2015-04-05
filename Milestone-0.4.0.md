@@ -1,5 +1,7 @@
 # Milestone 0.4.0
 
+Due by May 1, 2015 (see [milestone issues](https://github.com/interpretation-experiment/gistr-app/milestones)).
+
 ## Application
 
 This release focuses on task development and user meta-information. It features:
