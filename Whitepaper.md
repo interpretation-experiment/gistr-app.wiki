@@ -36,13 +36,11 @@ Other disciplines work on this subject with different focuses and valuable criti
 
 I'm not a linguist, and this study is obviously affected by linguistics-level effects that I don't know about. I don't plan to address that apart from augmenting my basic knowledge of linguistic effects by going to the LOT Summer School 2015, presenting my stuff at [Martin Hilpert's discussion group "Issues in language variation and change"](http://www.lotschool.nl/files/schools/2015_Summerschool_Leuven/course%20descriptions/RDG%20Martin%20Hilpert.php), and asking around as much as I can.
 
-### Situated/embodied cognition
+### Situated/embodied/extended cognition
 
-Epidemiology of Representations rests of the fodorian idea of cognition where the brain is a storehouse of representations and everything happens in there. There has been a substantial move in philosophy of the mind from this position to a position positing the central role of environment. In a nutshell, cognition is an exploration of the environment (vs. storing representations of the environment) and as such cannot be considered out of its environment. Some philosophers go so far as to consider that the environment is part of the cognitive device.
+Epidemiology of Representations rests of the fodorian idea of cognition where the brain is a storehouse of representations and everything happens in there. During the 2000's there has been a substantial move in philosophy of mind from this position to a position positing the central role of environment. In a nutshell, cognition is an exploration of the environment (vs. storing representations of the environment) and as such cannot be considered out of its environment. Some philosophers go so far as to consider that the environment is part of the cognitive device.
 
-This line of thinking has greatly improved the way cognitive science approaches contextual/situational information and interaction, and has led to many experimental breakthroughs (mostly in perception, e.g. perception substitution devices [[O'Regan & Noë](http://journals.cambridge.org/action/displayAbstract?aid=125084)], but also in the analysis of interaction [FIXME: ref]).
-
-**Fill HERE**
+This line of thinking has greatly improved the way cognitive science analyzes contextual/situational information and interaction, has led to many experimental breakthroughs (that I know of, mostly in perception, e.g. perception substitution devices [[O'Regan & Noë, 2001](http://journals.cambridge.org/action/displayAbstract?aid=125084)]), and has a number of implications for how perception and affect should be tackled (e.g. [Bower & Gallagher, 2013](http://ro.uow.edu.au/lhapapers/1279/)).
 
 ### Social anthropology
 
