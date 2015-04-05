@@ -18,10 +18,10 @@ Up to now Epidemiology of Representations has focused on cultural bodily practic
 * portraits [[Morin, 2013](http://www.ehbonline.org/article/S1090-5138(13)00005-6/abstract)],  [TODO: read]
 * religion [[Boyer, 2001](http://books.google.de/books?id=rhFQN0PkMJEC)] [TODO: read]
 
-interfacing with studies of diachronic evolution of language on the way [Claidière, Smith, Kirby, & Fagot, 2014]. [TODO: read]
+interfacing with studies of diachronic evolution of language on the way [[Claidière, Smith, Kirby, & Fagot, 2014](http://rspb.royalsocietypublishing.org/content/281/1797/20141541.short)]. [TODO: read]
 
 Recently, practices with short intragenerational lifecycles like
-* music [MacCallum, Mauch, Burt, & Leroi, 2012], [TODO: read]
+* music [[MacCallum, Mauch, Burt, & Leroi, 2012](http://www.pnas.org/content/109/30/12081.short)], [TODO: read]
 * risk perception (abstracting away from individual variation) [Moussaïd, Brighton, & Gaissmaier, 2015 - in press], [TODO: read]
 
 that have less to do with changes in bodily practice, and more with interpretation, have started to be studied. I aim to bring a new case in this area of short lifecycle opinion dynamics by studying the semantic evolution of short sentences and short stories in interpretation chains. What change takes place here is mainly due to interpretation and the reconstructional component of memory [FIXME: ref somewhat more recent than Bartlett, 1932] which, as mentioned above, involves many levels and is influenced by many factors. Therefore, after starting at the macro scale where individual variation and context details are abstracted out, I also aim to gradually move towards the meso scale, integrating more contextual and personal details and factors as I go along.
