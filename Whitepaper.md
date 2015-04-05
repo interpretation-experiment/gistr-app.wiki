@@ -71,9 +71,9 @@ To do this, we build an experiment where subjects repeatedly memorize and rewrit
 
 **Perspectives**
 * Effect of stimulus degradation, e.g. change of direction in the bias [FIXME: ref]
-* Effect of social proximity [Scherer & Cho, 2003; Binder, Scheufele, Brossard, & Gunther, 2011] [TODO: read]
-* Effect of emotional state [Kramer, Guillory, & Hancock, 2014] [TODO: read]
-* Effect of interaction setup/framing [FIXME: ref Kahneman for framing, other for interaction?]
+* Effect of social proximity [[Scherer & Cho, 2003](http://onlinelibrary.wiley.com/doi/10.1111/1539-6924.00306/abstract); [Binder, Scheufele, Brossard, & Gunther, 2011](http://onlinelibrary.wiley.com/doi/10.1111/j.1539-6924.2010.01516.x/abstract)] [TODO: read]
+* Effect of emotional state [[Kramer, Guillory, & Hancock, 2014](http://www.pnas.org/content/111/24/8788.long)] [TODO: read]
+* Effect of interaction setup/framing [[Kahneman & Tversky, 1996](http://psy2.ucsd.edu/~mckenzie/KahnemanTversky1996PsychRev.pdf), for framing] [FIXME: embodied ref for interaction?]
 
 ## Development
 
