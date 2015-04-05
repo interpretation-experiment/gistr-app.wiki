@@ -8,5 +8,7 @@ This release focuses on task development and user meta-information. It features:
 * [ ] Pretasks, that users must complete before starting to play (or to keep playing):
   * [ ] A reading/writing speed test to adjust read/write time factors,
   * [ ] A memory span test
-* [ ] Personality and social questionnaires, required to keep playing after a given time
-* [ ] UI to set email, change and reset password
+* [ ] Questionnaires (required to keep playing after a given time)
+  * [ ] Demographics (age, gender, CSP)
+  * [ ] Personality?
+* [ ] UI to set email, change username, change and reset password
