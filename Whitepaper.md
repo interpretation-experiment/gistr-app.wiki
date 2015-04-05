@@ -34,7 +34,7 @@ Other disciplines work on this subject with different focuses and valuable criti
 
 ### Linguistics
 
-I'm not a linguist, and this study is obviously affected by linguistics-level effects that I don't know about. I don't plan to address that apart from augmenting my basic knowledge of linguistic effects by going to the LOT Summer School 2015, presenting my stuff at [Martin Hilpert's discussion group "Issues in language variation and change"](http://www.lotschool.nl/files/schools/2015_Summerschool_Leuven/course%20descriptions/RDG%20Martin%20Hilpert.php), and asking around as much as I can.
+I'm not a linguist, and this study is obviously affected by linguistics-level effects that I don't know about. I plan to address that issue, in a limited way, by augmenting my basic knowledge of linguistic effects by going to the LOT Summer School 2015, presenting my stuff at [Martin Hilpert's discussion group "Issues in language variation and change"](http://www.lotschool.nl/files/schools/2015_Summerschool_Leuven/course%20descriptions/RDG%20Martin%20Hilpert.php), and asking around as much as I can.
 
 ### Situated/embodied/extended cognition
 
@@ -51,7 +51,9 @@ Adopting much of the "embodied" position w.r.t. representations, social anthropo
 
 ### Treatment
 
-Each of these disciplines would have many valuable criticisms addressing the shortcomings of how this study is currently conceptualized and planned. As explained above, the plan is to start from the Epidemiology of Representations approach and, if time allows, gradually incorporate criticism as it serves the purpose of explaining the collected data and refining the conditions. For instance, the embodied and social anthropology critique would prove useful in trying to develop conditions taking the context into account (which in turn would probably allow us to explain some noise).
+Each of these disciplines would have many valuable criticisms addressing the shortcomings of how this study is currently conceptualized and planned. But as explained above, the plan is to start from the Epidemiology of Representations approach and, if time allows, gradually incorporate criticism as it serves the purpose of explaining the collected data and refining the conditions. (For instance, the embodied and social anthropology critique would prove useful in trying to develop conditions taking the context into account, which in turn would probably allow us to explain some noise.)
+
+The bottom line is that all studies have their shortcomings and these criticisms will most likely not be addressed in the immediate future. Although the distant future sure would like to.
 
 ## Experiment Breakout
 
