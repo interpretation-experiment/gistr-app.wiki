@@ -42,15 +42,11 @@ With manual coding on our chosen sentences, we can examine the appearance/disapp
 
 [image here]
 
-...the evolution of sentence plausibility (which could happen by conversion from non-plausible to plausible, or disappearance of non-plausible elements, ...):
+...the evolution of sentence plausibility (which could happen by conversion from non-plausible to plausible, or disappearance of non-plausible elements, ...), known reasoning fallacies (created, maintained, corrected, or lost):
 
 [image here]
 
-...the evolution of known reasoning fallacies (created, maintained, corrected, or lost):
-
-[image here]
-
-And any two of these features we can again plot the tree path on a 2D plane, and extract the average drift through trees (if necessary re-projecting with a PCA):
+And with any two of these features we can again plot the tree path on a 2D plane, and extract the average drift through trees (if necessary re-projecting with a PCA):
 
 [image here]
 
