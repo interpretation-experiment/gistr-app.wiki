@@ -8,6 +8,7 @@ From Camille, Ariane, Marc.
 
 **UX**
 * The `play` > `sign in` > `sign up` > `profile` path loses the original `play` URL the user wanted: add a walkthrough after signing up / filling the profile.
+* Add a link *below* the sign in form to suggest signing up (flash it when credentials are bad)
 * The back button in the `/profile` page is not obvious: add a home button somewhere (could be next to save)
 * Language-detection in the `/play` task is disturbing, and not necessary.
 * The credit system doesn't seem clear: numbers (e.g. how many you have left) should be explained with tooltips
