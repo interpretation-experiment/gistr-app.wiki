@@ -26,7 +26,7 @@ Finally a full tree looks like this:
 
 We can do an [LDA](https://en.wikipedia.org/wiki/Latent_Dirichlet_allocation) analysis on the corpus of all sentences (or all sentences in a tree), project that in a 2D plane, and redraw the tree path from sentence to sentence in the 2D plane:
 
-[image here]
+![LDA evolution](https://i.imgur.com/xILxPml.png)
 
 **Notes**
 * With a per-tree LDA, would it make any sense to stack different projections from different trees?
