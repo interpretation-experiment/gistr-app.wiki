@@ -36,17 +36,15 @@ We can do an [LDA](https://en.wikipedia.org/wiki/Latent_Dirichlet_allocation) an
 
 Long-term evolution of sentence features (grammatical complexity as syntactical tree depth, ...) and averaged word features in sentences taken as bags of words:
 
-[image here]
+![Frequency and Age of Acquisition evolution](https://i.imgur.com/Sb59Mxc.png)
+
+...the evolution of sentence plausibility (which could happen by conversion from non-plausible to plausible, or disappearance of non-plausible elements, ...) and of known reasoning fallacies (created, maintained, corrected, or lost).
 
 With manual coding on our chosen sentences, we can examine the appearance/disappearance of elements from the sentence or story:
 
-[image here]
+![Evolution of items maintained](https://i.imgur.com/fQRVyjS.png)
 
-...the evolution of sentence plausibility (which could happen by conversion from non-plausible to plausible, or disappearance of non-plausible elements, ...), known reasoning fallacies (created, maintained, corrected, or lost):
-
-[image here]
-
-And with any two of these features we can again plot the tree path on a 2D plane, and extract the average drift through trees (if necessary re-projecting with a PCA):
+Finally, with any two of the above features we can again plot the tree path on a 2D plane, and extract the average drift through trees (if necessary re-projecting with a PCA):
 
 [image here]
 
