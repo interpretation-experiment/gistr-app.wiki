@@ -20,7 +20,7 @@ From Camille, Ariane, Marc, Karen.
 * It's not clear if punctuation and capitalization are important, so:
   * Make it clear in the instructions
   * Reflect that in the diff function (ending periods (`.`) should be ignored)
-* It's energy-consuming:
+* It's energy-consuming, so generally try to make it easy and fun on the user:
   * Add a user performance score to create incentive
   * Every 3 sentences, show the diff to see how well you just did
   * Every 10 sentences, suggest to take a break and explore the trees you participated in
