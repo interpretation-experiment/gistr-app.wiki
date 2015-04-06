@@ -1,14 +1,15 @@
 # Pilot 1 (based on version 0.3.3)
 
-Participants: Camille, Telmo, Ségolène, Ariane.
+Participants: Camille, Telmo, Ségolène, Ariane, Marc, Karen.
 
 ## Feedback and suggestions
 
-From Camille & Ariane.
+From Camille, Ariane, Marc.
 
 **UX**
-* Language-detection in the `/play` task is disturbing, and not necessary
-* The back button in `/profile` page is not obvious: add a home button somewhere (could be next to save)
+* The `play` > `sign in` > `sign up` > `profile` path loses the original `play` URL the user wanted: add a walkthrough after signing up / filling the profile.
+* The back button in the `/profile` page is not obvious: add a home button somewhere (could be next to save)
+* Language-detection in the `/play` task is disturbing, and not necessary.
 * The credit system doesn't seem clear: numbers (e.g. how many you have left) should be explained with tooltips
 * A picture/drawing instead of text instructions would be better in `/play`
 
