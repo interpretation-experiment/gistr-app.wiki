@@ -46,6 +46,12 @@ With manual coding on our chosen sentences, we can examine the appearance/disapp
 
 Finally, with any two of the above features we can again plot the tree path on a 2D plane, and extract the average drift through trees (if necessary re-projecting with a PCA).
 
+### Author classification
+
+With author questionnaires on social class and personality, we can look at correlations between author bias and characteristic:
+
+![Author biases](https://i.imgur.com/2VB3yds.png)
+
 ### MemeTracker machinery
 
 We can also apply the Memetracker/BrainsCopyPaste machinery at relatively low cost to confirm previous results:
