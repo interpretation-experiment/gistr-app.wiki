@@ -12,7 +12,8 @@ From Camille, Ariane, Marc.
 * The back button in the `/profile` page is not obvious: add a home button somewhere (could be next to save)
 * Language-detection in the `/play` task is disturbing, and not necessary.
 * The credit system doesn't seem clear: numbers (e.g. how many you have left) should be explained with tooltips
-* A picture/drawing instead of text instructions would be better in `/play`
+* A picture/drawing instead of text instructions would be better in `/play`. Also explain that it's *normal* if you didn't have the time to read.
+* Add a feedback channel: button or sidelink or something
 
 **Rewriting task**
 * It's not clear if punctuation and capitalization are important, so:
