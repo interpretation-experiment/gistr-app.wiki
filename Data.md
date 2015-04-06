@@ -44,9 +44,7 @@ With manual coding on our chosen sentences, we can examine the appearance/disapp
 
 ![Evolution of items maintained](https://i.imgur.com/fQRVyjS.png)
 
-Finally, with any two of the above features we can again plot the tree path on a 2D plane, and extract the average drift through trees (if necessary re-projecting with a PCA):
-
-[image here]
+Finally, with any two of the above features we can again plot the tree path on a 2D plane, and extract the average drift through trees (if necessary re-projecting with a PCA).
 
 ### MemeTracker machinery
 
