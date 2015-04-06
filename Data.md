@@ -2,9 +2,7 @@
 
 What the data currently looks like, what it affords us, and how to question it.
 
-## Schematics
-
-### Trees
+## Trees preview
 
 The trees we collect look like this:
 
@@ -14,7 +12,7 @@ A detailed tree looks like this:
 
 ![Small tree detail](https://i.imgur.com/FAaGbCf.png)
 
-When selecting sentences:
+Bonus: when selecting sentences in the tree we get the detail:
 
 ![Small tree detail with selection](https://i.imgur.com/CMcV7mo.png)
 
@@ -22,16 +20,46 @@ Finally a full tree looks like this:
 
 ![Full tree detail](https://i.imgur.com/rbAMNgF.png)
 
-## Questions for the data
+## Questions to the data
 
-* We can immediately apply the Memetracker/BrainsCopyPaste machinery:
-  * evolution of features when words are replaced during a reformulation,
-  * substitutability of features to disappearance/substitution
-  * substitutability of features to appearance/target-of-substitution (Jean-Philippe's idea)
-* Long-term evolution of sentence features (grammatical complexity as syntactical tree depth, ...) and averaged word features in sentences taken as bags of words
-* With manual coding on our chosen sentences, examine:
-  * Evolution of sentence plausibility (which could happen by conversion from non-plausible to plausible, or disappearance of non-plausible elements, ...)
-  * Evolution of known reasoning fallacies (created, maintained, corrected, or lost)
+### Topic evolution
+
+We can do an [LDA](https://en.wikipedia.org/wiki/Latent_Dirichlet_allocation) analysis on the corpus of all sentences (or all sentences in a tree), project that in a 2D plane, and redraw the tree path from sentence to sentence in the 2D plane:
+
+[image here]
+
+**Notes**
+* With a per-tree LDA, would it make any sense to stack different projections from different trees?
+* With a global LDA, we might not observe any drift in topics (unless we take semantically related trees)
+
+### Feature evolution
+
+Long-term evolution of sentence features (grammatical complexity as syntactical tree depth, ...) and averaged word features in sentences taken as bags of words:
+
+[image here]
+
+With manual coding on our chosen sentences, we can examine the appearance/disappearance of elements from the sentence or story:
+
+[image here]
+
+...the evolution of sentence plausibility (which could happen by conversion from non-plausible to plausible, or disappearance of non-plausible elements, ...):
+
+[image here]
+
+...the evolution of known reasoning fallacies (created, maintained, corrected, or lost):
+
+[image here]
+
+And any two of these features we can again plot the tree path on a 2D plane, and extract the average drift through trees (if necessary re-projecting with a PCA):
+
+[image here]
+
+### MemeTracker machinery
+
+We can also apply the Memetracker/BrainsCopyPaste machinery at relatively low cost to confirm previous results:
+* evolution of features when words are replaced during a reformulation,
+* substitutability of features to disappearance/substitution
+* substitutability of features to appearance/target-of-substitution (Jean-Philippe's idea)
 
 ## Formal cost estimation
 
