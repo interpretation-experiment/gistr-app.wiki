@@ -2,6 +2,26 @@
 
 What the data currently looks like, what it affords us, and how to question it.
 
+## Schematics
+
+### Trees
+
+The trees we collect look like this:
+
+![Tree list](https://i.imgur.com/jUgwqLt.png)
+
+A detailed tree looks like this:
+
+![Small tree detail](https://i.imgur.com/FAaGbCf.png)
+
+When selecting sentences:
+
+![Small tree detail with selection](https://i.imgur.com/CMcV7mo.png)
+
+Finally a full tree looks like this:
+
+![Full tree detail](https://i.imgur.com/rbAMNgF.png)
+
 ## Questions for the data
 
 * We can immediately apply the Memetracker/BrainsCopyPaste machinery:
