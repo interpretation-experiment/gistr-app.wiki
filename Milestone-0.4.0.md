@@ -15,3 +15,5 @@ This release focuses on task development and user meta-information. It features:
   * [ ] [#8](https://github.com/interpretation-experiment/gistr-app/issues/8) Demographics (age, gender, CSP)
   * [ ] [#9](https://github.com/interpretation-experiment/gistr-app/issues/9) Personality?
 * [ ] [#10](https://github.com/interpretation-experiment/gistr-app/issues/10) UI to set email, change username, change and reset password
+* [ ] [#12](https://github.com/interpretation-experiment/gistr-app/issues/12) Develop tree viz a little more
+  * [ ] [#13](https://github.com/interpretation-experiment/gistr-app/issues/13) Add diffing
