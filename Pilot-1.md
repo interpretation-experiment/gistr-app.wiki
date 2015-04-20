@@ -14,7 +14,7 @@ From Camille, Ariane, Marc, Karen.
 * Word counting is annoying in the `/play` task -- set it as a tooltip on the `Continue` button. Also clarify that in `/suggest` (e.g.: "your sentence must be at least 10 words long (type X more)")
 * The credit system doesn't seem clear: numbers (e.g. how many you have left) should be explained, using [intro.js](https://usablica.github.io/intro.js/)
 * A picture/drawing instead of text instructions would be better in `/play`. Also explain that it's *normal* if you didn't have the time to read. Use [intro.js](https://usablica.github.io/intro.js/).
-* Add a feedback channel: button or sidelink or something
+* Add a feedback channel: [mibew](https://mibew.org/) live chat
 
 **Rewriting task**
 * It's not clear if punctuation and capitalization are important, so:
