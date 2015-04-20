@@ -17,6 +17,7 @@ Links and things that may or may not be done later.
 ## Animation
 
 * [liquid-fire](https://github.com/ef4/liquid-fire)
+* [spin.js](https://fgnass.github.io/spin.js/)
 
 ## Deployment for large scale
 
