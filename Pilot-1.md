@@ -21,6 +21,5 @@ From Camille, Ariane, Marc, Karen.
   * Make it clear in the instructions
   * Reflect that in the diff function (ending periods (`.`) should be ignored)
 * It's energy-consuming, so generally try to make it easy and fun on the user:
-  * Add a user performance score to create incentive
-  * Every 3 sentences, show the diff to see how well you just did
-  * Every 10 sentences, suggest to take a break and explore the trees you participated in
+  * Add a user performance score to create incentive, and possibly a payment bonus in the controlled version
+  * In the game version: every 3 sentences, show the diff to see how well you just did; every 10 sentences, suggest to take a break and explore the trees you participated in. In the controlled version: suggest a break every 10 sentences
