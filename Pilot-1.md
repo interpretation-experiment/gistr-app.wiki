@@ -15,7 +15,7 @@ From Camille, Ariane, Marc, Karen, my second mid-term PhD committee made of Jean
 * The credit system doesn't seem clear: numbers (e.g. how many you have left) should be explained, using [intro.js](https://usablica.github.io/intro.js/)
 * A picture/drawing instead of text instructions would be better in `/play`. Also explain that it's *normal* if you didn't have the time to read. Use [intro.js](https://usablica.github.io/intro.js/).
 * Add a feedback channel: [mibew](https://mibew.org/) live chat
-* Use a progress-clock instead of a progress-bar for all timings
+* [x] Use a progress-clock instead of a progress-bar for all timings
 
 **Rewriting task**
 * It's not clear if punctuation and capitalization are important, so:
