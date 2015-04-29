@@ -22,6 +22,7 @@ Links and things that may or may not be done later.
 ## Deployment for large scale
 
 * [ember-cli-deploy](https://github.com/ember-cli/ember-cli-deploy)
+* Sentry with [raven.js](https://github.com/getsentry/raven-js)
 
 ## Testing
 
