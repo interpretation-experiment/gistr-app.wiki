@@ -25,7 +25,7 @@ Links and things that may or may not be done later.
 
 ## Testing
 
-* https://github.com/jakerella/jquery-mockjax
-* https://github.com/trek/pretender
-* https://github.com/teddyzeenny/ember-data-factory
-* Getting fake timers with Ember right: https://stackoverflow.com/questions/21896003/how-do-i-test-ember-run-later-with-sinon
+* [jquery-mockjax](https://github.com/jakerella/jquery-mockjax)
+* [pretender](https://github.com/trek/pretender)
+* [ember-data-factory](https://github.com/teddyzeenny/ember-data-factory)
+* [Getting fake timers with Ember right](https://stackoverflow.com/questions/21896003/how-do-i-test-ember-run-later-with-sinon)
