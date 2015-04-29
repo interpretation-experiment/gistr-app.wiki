@@ -10,14 +10,14 @@
   * [ ] [exp] [#25](https://github.com/interpretation-experiment/gistr-app/issues/25) Don't explain the purpose of the experiment beforehand, do it after (remove wiki, "learn more", and other meta links)
 
 **UX / affordances**
-* [ ] [#15](https://github.com/interpretation-experiment/gistr-app/issues/15) The `play` > `sign in` > `sign up` > `profile` path loses the original `play` URL the user wanted: add a walkthrough after signing up / filling the profile. This should also explain the credit system numbers with [intro.js](https://usablica.github.io/intro.js/)
+* [ ] [#15](https://github.com/interpretation-experiment/gistr-app/issues/15) The `play` > `sign in` > `sign up` > `profile` path loses the original `play` URL the user wanted: add a walkthrough after signing up / filling the profile. This should also explain the credit system numbers with [intro.js](https://github.com/thefrontside/ember-introjs)
 * [ ] [#16](https://github.com/interpretation-experiment/gistr-app/issues/16) Add a link *below* the sign in form to suggest signing up (flash it when credentials are bad)
 * [ ] [#17](https://github.com/interpretation-experiment/gistr-app/issues/17) Home buttons in all level 1 urls (especially, make it obvious in `profile`), back button in level 2 urls
 * [ ] [#18](https://github.com/interpretation-experiment/gistr-app/issues/18) Remove language-detection in the `play` task (not necessary)
 * [ ] [#19](https://github.com/interpretation-experiment/gistr-app/issues/19) Clarify word counting in the `play` task: set it as a tooltip on the `Continue` button.
 * [ ] [#20](https://github.com/interpretation-experiment/gistr-app/issues/120) Clarify word counting that in `suggest`: set "your sentence must be at least 10 words long (type X more)"
 * [x] Use a progress-clock instead of a progress-bar for all timings
-* [ ] [#21](https://github.com/interpretation-experiment/gistr-app/issues/21) Use an animated drawing or [intro.js](https://usablica.github.io/intro.js/) instead of text instructions in `play` (also explain that it's *normal* if you didn't have the time to read).
+* [ ] [#21](https://github.com/interpretation-experiment/gistr-app/issues/21) Use an animated drawing or [intro.js](https://github.com/thefrontside/ember-introjs) instead of text instructions in `play` (also explain that it's *normal* if you didn't have the time to read).
 * [ ] [#22](https://github.com/interpretation-experiment/gistr-app/issues/22) Add [mibew](https://mibew.org/) live chat as a feedback channel
 * [ ] [#10](https://github.com/interpretation-experiment/gistr-app/issues/10) UI to set email, change username, change and reset password
 * [ ] [#12](https://github.com/interpretation-experiment/gistr-app/issues/12) Develop tree viz a little more
