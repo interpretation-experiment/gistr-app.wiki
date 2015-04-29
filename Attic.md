@@ -22,3 +22,10 @@ Links and things that may or may not be done later.
 ## Deployment for large scale
 
 * [ember-cli-deploy](https://github.com/ember-cli/ember-cli-deploy)
+
+## Testing
+
+* https://github.com/jakerella/jquery-mockjax
+* https://github.com/trek/pretender
+* https://github.com/teddyzeenny/ember-data-factory
+* Getting fake timers with Ember right: https://stackoverflow.com/questions/21896003/how-do-i-test-ember-run-later-with-sinon
