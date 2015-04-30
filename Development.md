@@ -4,7 +4,7 @@
 
 **Architectural changes**
 * [x] [#14](https://github.com/interpretation-experiment/gistr-app/issues/14) Separate game and experiment (integrated with Prolific Academic) flavours
-* [ ] [#5](https://github.com/interpretation-experiment/gistr-app/issues/5) Define an experiment lifecycle mechanism through which the users go. Use this to track what the users have completed and what they need to unblock the next step (i.e. what should be shown to them, what they must do before anything else, etc.)
+* [x] [#5](https://github.com/interpretation-experiment/gistr-app/issues/5) Define an experiment lifecycle mechanism through which the users go. Use this to track what the users have completed and what they need to unblock the next step (i.e. what should be shown to them, what they must do before anything else, etc.)
   * [ ] [exp] [#23](https://github.com/interpretation-experiment/gistr-app/issues/23) Set a target number of reformulations and exclude subjects that have reached it (people can't participate twice)
   * [ ] [exp] [#24](https://github.com/interpretation-experiment/gistr-app/issues/24) Don't show trees you've participated in until the end of the experiment
   * [ ] [exp] [#25](https://github.com/interpretation-experiment/gistr-app/issues/25) Don't explain the purpose of the experiment beforehand, do it after (remove wiki, "learn more", and other meta links)
