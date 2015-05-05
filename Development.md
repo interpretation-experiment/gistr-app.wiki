@@ -40,7 +40,7 @@
   * [ ] [#8](https://github.com/interpretation-experiment/gistr-app/issues/8) General questionnaire including demographics (age, gender, CSP), and how the subject heard about the game/exp (to avoid bias)
 
 **Content**
-* [ ] Shape trees with 6-7 branches with lower depth, e.g. 8, since it'll be interesting to compare between branches instead of between iteration `n` and `n+1`
+* [x] Shape trees with 6-7 branches with lower depth, e.g. 8, since it'll be interesting to compare between branches instead of between iteration `n` and `n+1`
 * [ ] [#31](https://github.com/interpretation-experiment/gistr-app/issues/31) Use the launch for the next pilot also: also try a few long paragraphs, where we'll really get the gist
 
 **Launch**
