@@ -5,7 +5,7 @@
 **Architectural changes**
 * [x] [#14](https://github.com/interpretation-experiment/gistr-app/issues/14) Separate game and experiment (integrated with Prolific Academic) flavours. For the moment the game flavour is left aside.
 * [x] [#5](https://github.com/interpretation-experiment/gistr-app/issues/5) Define an experiment lifecycle mechanism through which the users go. Use this to track what the users have completed and what they need to unblock the next step (i.e. what should be shown to them, what they must do before anything else, etc.)
-  * [ ] [exp] [#23](https://github.com/interpretation-experiment/gistr-app/issues/23) Set a target number of reformulations and exclude subjects that have reached it (people can't participate twice)
+  * [x] [exp] [#23](https://github.com/interpretation-experiment/gistr-app/issues/23) Set a target number of reformulations and exclude subjects that have reached it (people can't participate twice)
   * [ ] [exp] [#24](https://github.com/interpretation-experiment/gistr-app/issues/24) Tree access depends on the lifecycle and staff status
   * [ ] [exp] [#25](https://github.com/interpretation-experiment/gistr-app/issues/25) Don't explain the purpose of the experiment beforehand, do it after (remove wiki, "learn more", and other meta links)
 
@@ -28,8 +28,8 @@
   * [ ] [#27](https://github.com/interpretation-experiment/gistr-app/issues/27) Add a user performance score to create incentive
   * [ ] [exp] [#28](https://github.com/interpretation-experiment/gistr-app/issues/28) Add a payment bonus
   * [ ] [game] [#29](https://github.com/interpretation-experiment/gistr-app/issues/29) Every 3 sentences, show the diff to see how well you just did; every 5 sentences, suggest to take a break and explore the trees you participated in
-  * [ ] [#30](https://github.com/interpretation-experiment/gistr-app/issues/30) Suggest a break every 10 sentences
-* [ ] [#26](https://github.com/interpretation-experiment/gistr-app/issues/26) Add a training phase to `play`
+  * [x] [#30](https://github.com/interpretation-experiment/gistr-app/issues/30) Suggest a break every 10 sentences
+* [x] [#26](https://github.com/interpretation-experiment/gistr-app/issues/26) Add a training phase to `play`
 * [ ] [#4](https://github.com/interpretation-experiment/gistr-app/issues/4) Distraction task between reading and writing ("disjunctive reasoning problem"?)
 
 **Pretasks**
