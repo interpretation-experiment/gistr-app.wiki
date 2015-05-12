@@ -7,7 +7,7 @@
 * [x] [#5](https://github.com/interpretation-experiment/gistr-app/issues/5) Define an experiment lifecycle mechanism through which the users go. Use this to track what the users have completed and what they need to unblock the next step (i.e. what should be shown to them, what they must do before anything else, etc.)
   * [x] [exp] [#23](https://github.com/interpretation-experiment/gistr-app/issues/23) Set a target number of reformulations and exclude subjects that have reached it (people can't participate twice)
   * [ ] [exp] [#24](https://github.com/interpretation-experiment/gistr-app/issues/24) Tree access depends on the lifecycle and staff status
-  * [ ] [exp] [#25](https://github.com/interpretation-experiment/gistr-app/issues/25) Don't explain the purpose of the experiment beforehand, do it after (remove wiki, "learn more", and other meta links)
+  * [x] [exp] [#25](https://github.com/interpretation-experiment/gistr-app/issues/25) Don't explain the purpose of the experiment beforehand, do it after (remove wiki, "learn more", and other meta links)
 
 **UX / affordances**
 * [ ] [#15](https://github.com/interpretation-experiment/gistr-app/issues/15) The `play` > `sign in` > `sign up` > `profile` path loses the original `play` URL the user wanted: add a walkthrough after signing up / filling the profile. This should also explain the credit system numbers with [intro.js](https://github.com/thefrontside/ember-introjs)
