@@ -15,7 +15,7 @@
 * [x] [#17](https://github.com/interpretation-experiment/gistr-app/issues/17) Home buttons in all level 1 urls (especially, make it obvious in `profile`), back button in level 2 urls
 * [x] [#18](https://github.com/interpretation-experiment/gistr-app/issues/18) Remove language-detection in the `play` task (not necessary)
 * [x] [#19](https://github.com/interpretation-experiment/gistr-app/issues/19) Clarify word counting in the `play` task: set it as a tooltip on the `Continue` button.
-* [ ] [#20](https://github.com/interpretation-experiment/gistr-app/issues/20) Clarify word counting that in `suggest`: set "your sentence must be at least 10 words long (type X more)"
+* [x] [#20](https://github.com/interpretation-experiment/gistr-app/issues/20) Clarify word counting that in `suggest`: set "your sentence must be at least 10 words long (type X more)"
 * [x] Use a progress-clock instead of a progress-bar for all timings
 * [ ] [#21](https://github.com/interpretation-experiment/gistr-app/issues/21) Use an animated drawing or [intro.js](https://github.com/thefrontside/ember-introjs) instead of text instructions in `play` (also explain that it's *normal* if you didn't have the time to read).
 * [ ] [#22](https://github.com/interpretation-experiment/gistr-app/issues/22) Add [mibew](https://mibew.org/) live chat as a feedback channel
