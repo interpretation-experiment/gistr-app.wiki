@@ -13,7 +13,7 @@
 * [ ] [#15](https://github.com/interpretation-experiment/gistr-app/issues/15) The `play` > `sign in` > `sign up` > `profile` path loses the original `play` URL the user wanted: add a walkthrough after signing up / filling the profile. This should also explain the credit system numbers with [intro.js](https://github.com/thefrontside/ember-introjs)
 * [x] [#16](https://github.com/interpretation-experiment/gistr-app/issues/16) Add a link *below* the sign in form to suggest signing up (flash it when credentials are bad)
 * [x] [#17](https://github.com/interpretation-experiment/gistr-app/issues/17) Home buttons in all level 1 urls (especially, make it obvious in `profile`), back button in level 2 urls
-* [ ] [#18](https://github.com/interpretation-experiment/gistr-app/issues/18) Remove language-detection in the `play` task (not necessary)
+* [x] [#18](https://github.com/interpretation-experiment/gistr-app/issues/18) Remove language-detection in the `play` task (not necessary)
 * [ ] [#19](https://github.com/interpretation-experiment/gistr-app/issues/19) Clarify word counting in the `play` task: set it as a tooltip on the `Continue` button.
 * [ ] [#20](https://github.com/interpretation-experiment/gistr-app/issues/120) Clarify word counting that in `suggest`: set "your sentence must be at least 10 words long (type X more)"
 * [x] Use a progress-clock instead of a progress-bar for all timings
