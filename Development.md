@@ -22,7 +22,7 @@
 * [ ] [#10](https://github.com/interpretation-experiment/gistr-app/issues/10) UI to set email, change username, change and reset password
 * [ ] [#12](https://github.com/interpretation-experiment/gistr-app/issues/12) Develop tree viz a little more
   * [ ] [#13](https://github.com/interpretation-experiment/gistr-app/issues/13) Add diffing
-* [ ] [#33][https://github.com/interpretation-experiment/gistr-app/issues/33] Use [ember-autoresize](https://github.com/paddle8/ember-autoresize)
+* [ ] [#33](https://github.com/interpretation-experiment/gistr-app/issues/33) Use [ember-autoresize](https://github.com/paddle8/ember-autoresize)
 
 **Task**
 * It's energy-consuming, so generally try to make it easy and fun on the user:
