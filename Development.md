@@ -10,7 +10,7 @@
   * [x] [exp] [#25](https://github.com/interpretation-experiment/gistr-app/issues/25) Don't explain the purpose of the experiment beforehand, do it after (remove wiki, "learn more", and other meta links)
 
 **UX / affordances**
-* [ ] [#15](https://github.com/interpretation-experiment/gistr-app/issues/15) The `play` > `sign in` > `sign up` > `profile` path loses the original `play` URL the user wanted: add a walkthrough after signing up / filling the profile. This should also explain the credit system numbers with [intro.js](https://github.com/thefrontside/ember-introjs)
+* [x] [#15](https://github.com/interpretation-experiment/gistr-app/issues/15) The `play` > `sign in` > `sign up` > `profile` path loses the original `play` URL the user wanted: add a walkthrough after signing up / filling the profile. This should also explain the credit system numbers with [intro.js](https://github.com/thefrontside/ember-introjs)
 * [x] [#16](https://github.com/interpretation-experiment/gistr-app/issues/16) Add a link *below* the sign in form to suggest signing up (flash it when credentials are bad)
 * [x] [#17](https://github.com/interpretation-experiment/gistr-app/issues/17) Home buttons in all level 1 urls (especially, make it obvious in `profile`), back button in level 2 urls
 * [x] [#18](https://github.com/interpretation-experiment/gistr-app/issues/18) Remove language-detection in the `play` task (not necessary)
