@@ -17,7 +17,7 @@
 * [x] [#19](https://github.com/interpretation-experiment/gistr-app/issues/19) Clarify word counting in the `play` task: set it as a tooltip on the `Continue` button.
 * [x] [#20](https://github.com/interpretation-experiment/gistr-app/issues/20) Clarify word counting that in `suggest`: set "your sentence must be at least 10 words long (type X more)"
 * [x] Use a progress-clock instead of a progress-bar for all timings
-* [ ] [#21](https://github.com/interpretation-experiment/gistr-app/issues/21) Use an animated drawing or [intro.js](https://github.com/thefrontside/ember-introjs) instead of text instructions in `play` (also explain that it's *normal* if you didn't have the time to read).
+* [x] [#21](https://github.com/interpretation-experiment/gistr-app/issues/21) Use an animated drawing or [intro.js](https://github.com/thefrontside/ember-introjs) instead of text instructions in `play` (also explain that it's *normal* if you didn't have the time to read).
 * [ ] [#22](https://github.com/interpretation-experiment/gistr-app/issues/22) Add [mibew](https://mibew.org/) live chat as a feedback channel
 * [ ] [#10](https://github.com/interpretation-experiment/gistr-app/issues/10) UI to set email, change username, change and reset password
 * [ ] [#12](https://github.com/interpretation-experiment/gistr-app/issues/12) Develop tree viz a little more
