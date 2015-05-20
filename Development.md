@@ -23,7 +23,7 @@
 * [ ] [#12](https://github.com/interpretation-experiment/gistr-app/issues/12) Develop tree viz a little more
   * [ ] [#13](https://github.com/interpretation-experiment/gistr-app/issues/13) Add diffing
 * [x] [#33](https://github.com/interpretation-experiment/gistr-app/issues/33) Use [ember-autoresize](https://github.com/paddle8/ember-autoresize)
-* [ ] [#37](https://github.com/interpretation-experiment/gistr-app/issues/37) Add a global progress bar in play in exp mode
+* [x] [#37](https://github.com/interpretation-experiment/gistr-app/issues/37) Add a global progress bar in play in exp mode
 * [x] [#38](https://github.com/interpretation-experiment/gistr-app/issues/38) Properly warn when the exp itself starts (going out of training)
 
 **Task**
