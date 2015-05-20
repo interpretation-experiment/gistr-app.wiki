@@ -27,7 +27,7 @@
 **Task**
 * It's energy-consuming, so generally try to make it easy and fun on the user:
   * [ ] [#27](https://github.com/interpretation-experiment/gistr-app/issues/27) Add a user performance score to create incentive
-  * [ ] [exp] [#28](https://github.com/interpretation-experiment/gistr-app/issues/28) Add a payment bonus
+  * [ ] ~~[exp] [#28](https://github.com/interpretation-experiment/gistr-app/issues/28) Add a payment bonus~~
   * [ ] [game] [#29](https://github.com/interpretation-experiment/gistr-app/issues/29) Every 3 sentences, show the diff to see how well you just did; every 5 sentences, suggest to take a break and explore the trees you participated in
   * [x] [#30](https://github.com/interpretation-experiment/gistr-app/issues/30) Suggest a break every 10 sentences
 * [x] [#26](https://github.com/interpretation-experiment/gistr-app/issues/26) Add a training phase to `play`
