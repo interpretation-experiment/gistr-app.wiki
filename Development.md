@@ -33,7 +33,7 @@
   * [ ] [game] [#29](https://github.com/interpretation-experiment/gistr-app/issues/29) Every 3 sentences, show the diff to see how well you just did; every 5 sentences, suggest to take a break and explore the trees you participated in
   * [x] [#30](https://github.com/interpretation-experiment/gistr-app/issues/30) Suggest a break every 10 sentences
 * [x] [#26](https://github.com/interpretation-experiment/gistr-app/issues/26) Add a training phase to `play`
-* [ ] [#4](https://github.com/interpretation-experiment/gistr-app/issues/4) Distraction task between reading and writing ("disjunctive reasoning problem"?)
+* [x] [#4](https://github.com/interpretation-experiment/gistr-app/issues/4) Distraction task between reading and writing ("disjunctive reasoning problem"?)
 
 **Pretasks**
 * Pretasks to be completed [exp] before playing or [game] to keep playing after a given time:
