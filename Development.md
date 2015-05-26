@@ -19,7 +19,7 @@
 * [x] Use a progress-clock instead of a progress-bar for all timings
 * [x] [#21](https://github.com/interpretation-experiment/gistr-app/issues/21) Use an animated drawing or [intro.js](https://github.com/thefrontside/ember-introjs) instead of text instructions in `play` (also explain that it's *normal* if you didn't have the time to read).
 * [ ] [#22](https://github.com/interpretation-experiment/gistr-app/issues/22) Add [mibew](https://mibew.org/) live chat as a feedback channel
-* [ ] [#10](https://github.com/interpretation-experiment/gistr-app/issues/10) UI to set email, change username, change and reset password
+* [x] [#10](https://github.com/interpretation-experiment/gistr-app/issues/10) UI to set email, change username, change and reset password
 * [ ] [#12](https://github.com/interpretation-experiment/gistr-app/issues/12) Develop tree viz a little more
   * [ ] [#13](https://github.com/interpretation-experiment/gistr-app/issues/13) Add diffing
 * [x] [#33](https://github.com/interpretation-experiment/gistr-app/issues/33) Use [ember-autoresize](https://github.com/paddle8/ember-autoresize)
