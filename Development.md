@@ -39,7 +39,7 @@
 * Pretasks to be completed [exp] before playing or [game] to keep playing after a given time:
   * [x] ~~[#6](https://github.com/interpretation-experiment/gistr-app/issues/6) A reading/writing speed test~~
   * [x] ~~[#11](https://github.com/interpretation-experiment/gistr-app/issues/11) Adjust read/write time factors accordingly~~
-  * [ ] [#7](https://github.com/interpretation-experiment/gistr-app/issues/7) A memory span test
+  * [x] [#7](https://github.com/interpretation-experiment/gistr-app/issues/7) A memory span test
   * [x] [#8](https://github.com/interpretation-experiment/gistr-app/issues/8) General questionnaire including demographics (age, gender, CSP), and how the subject heard about the game/exp (to avoid bias)
 
 **Content**
