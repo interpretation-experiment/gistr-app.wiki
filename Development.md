@@ -47,7 +47,7 @@
 * [ ] [#31](https://github.com/interpretation-experiment/gistr-app/issues/31) Use the launch for the next pilot also: also try a few long paragraphs, where we'll really get the gist
 
 **Launch**
-* [ ] [#32](https://github.com/interpretation-experiment/gistr-app/issues/32) Choose authentication and payment options
+* [x] [#32](https://github.com/interpretation-experiment/gistr-app/issues/32) Choose authentication and payment options
 
 
 ## Next iteration
