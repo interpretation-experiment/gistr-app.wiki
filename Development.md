@@ -5,8 +5,9 @@
 Final adjustments before launch.
 
 * [ ] [#31](https://github.com/interpretation-experiment/gistr-app/issues/31) Use the launch for the next pilot also: also try a few long paragraphs, where we'll really get the gist
-* [ ] [#47](https://github.com/interpretation-experiment/gistr-app/issues/47) Adjust presentational elements
-* [ ] [#48](https://github.com/interpretation-experiment/gistr-app/issues/48) Separate job question into facets
+* [x] [#47](https://github.com/interpretation-experiment/gistr-app/issues/47) Adjust presentational elements
+* [x] [#48](https://github.com/interpretation-experiment/gistr-app/issues/48) Questionnaire changes
+* [x] [#52](https://github.com/interpretation-experiment/gistr-app/issues/52) Measure proportion of reading time used
 
 ## Next iteration
 
