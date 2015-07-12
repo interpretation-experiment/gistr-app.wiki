@@ -10,6 +10,12 @@ Final adjustments before launch.
 * [ ] [#31](https://github.com/interpretation-experiment/gistr-app/issues/31) Use the launch for the next pilot also: also try a few long paragraphs, where we'll really get the gist
 * [ ] [#49](https://github.com/interpretation-experiment/gistr-app/issues/49) Test timing and indicate in play instructions
 
+## Immediate changes after current iteration
+
+* [ ] [#51](https://github.com/interpretation-experiment/gistr-app/issues/51) After first study, indicate time left in the progress bar
+* [ ] [#50](https://github.com/interpretation-experiment/gistr-app/issues/50) After first study, add example trees & reports to 'play' instructions and 'about'
+* [ ] [#54](https://github.com/interpretation-experiment/gistr-app/issues/54) After first study, refine the questionnaire
+
 ## Next iteration
 
 This iteration is still to be discussed depending on the results we obtain. It should focus on diversification of tasks and work on the inclusion of context. It features:
