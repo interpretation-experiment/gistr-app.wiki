@@ -16,7 +16,7 @@ Up to now Epidemiology of Representations has focused on cultural bodily practic
 * smoking [[Claidière & Sperber, 2007](http://booksandjournals.brillonline.com/content/journals/10.1163/156853707x171829)],
 * bloodletting [[Milton, Claidière, & Mercier, 2015](http://papers.ssrn.com/sol3/papers.cfm?abstract_id=2560786)],
 * portraits [[Morin, 2013](http://www.ehbonline.org/article/S1090-5138(13)00005-6/abstract)],  [TODO: read]
-* religion [[Boyer, 2001](http://books.google.de/books?id=rhFQN0PkMJEC)] [TODO: read]
+* religion [[Boyer, 2001](http://books.google.de/books?id=rhFQN0PkMJEC)], [TODO: read]
 
 interfacing with studies of diachronic evolution of language on the way [[Claidière, Smith, Kirby, & Fagot, 2014](http://rspb.royalsocietypublishing.org/content/281/1797/20141541.short)]. [TODO: read]
 
@@ -40,7 +40,7 @@ I'm not a linguist, and this study is obviously affected by linguistics-level ef
 
 Epidemiology of Representations rests on the fodorian idea of cognition where the brain is a storehouse of representations and everything happens in there. During the 2000's there has been a substantial move in philosophy of mind from this position to a position positing the central role of environment. In a nutshell, cognition is an exploration of the environment (vs. storing representations of the environment) and as such cannot be considered out of its environment. Some philosophers go so far as to consider that the environment is part of the cognitive device.
 
-This line of thinking has greatly improved the way cognitive science analyzes contextual/situational information and interaction, has led to many experimental breakthroughs (that I know of, mostly in perception, e.g. perception substitution devices [[O'Regan & Noë, 2001](http://journals.cambridge.org/action/displayAbstract?aid=125084)]), and has a number of implications for how perception and affect should be tackled (e.g. [Bower & Gallagher, 2013](http://ro.uow.edu.au/lhapapers/1279/)).
+This line of thinking has greatly improved the way cognitive science analyzes contextual/situational information and interaction, has led to many experimental breakthroughs (that I know of, mostly in perception, e.g. perception substitution devices [[O'Regan & Noë, 2001](http://journals.cambridge.org/action/displayAbstract?aid=125084)] [TODO: read]), and has a number of implications for how perception and affect should be tackled (e.g. [Bower & Gallagher, 2013](http://ro.uow.edu.au/lhapapers/1279/) [TODO: read]).
 
 ### Social anthropology
 
