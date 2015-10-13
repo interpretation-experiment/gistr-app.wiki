@@ -1,8 +1,8 @@
 ### [[Home]]
 
-### [[Whitepaper]]
+### [Whitepaper](https://osf.io/k7d38/wiki/Whitepaper/)
 
-### [[Data]]
+### [Data](https://osf.io/k7d38/wiki/Data/)
 
 ### [[Milestones]]
 * [[Development]]
