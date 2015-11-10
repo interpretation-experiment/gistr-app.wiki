@@ -14,12 +14,6 @@ Final adjustments before launch.
 * [x] [#62](https://github.com/interpretation-experiment/gistr-app/issues/62) No chart in reports when admin and word span isn't done
 * [x] [#49](https://github.com/interpretation-experiment/gistr-app/issues/49) Test timing and indicate in play instructions
 
-## Immediate changes after current iteration
-
-* [ ] [#51](https://github.com/interpretation-experiment/gistr-app/issues/51) After first study, indicate time left in the progress bar
-* [ ] [#50](https://github.com/interpretation-experiment/gistr-app/issues/50) After first study, add example trees & reports to 'play' instructions and 'about'
-* [ ] [#54](https://github.com/interpretation-experiment/gistr-app/issues/54) After first study, refine the questionnaire
-
 ## Next iteration
 
 This iteration is still to be discussed depending on the results we obtain. It should focus on diversification of tasks and work on the inclusion of context. It features:
