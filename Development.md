@@ -12,7 +12,7 @@ Final adjustments before launch.
 * [x] [#60](https://github.com/interpretation-experiment/gistr-app/issues/60) Adapt instructions to multi-sentence and multi-paragraph
 * [x] [#61](https://github.com/interpretation-experiment/gistr-app/issues/61) Prevent training texts from repeating
 * [x] [#62](https://github.com/interpretation-experiment/gistr-app/issues/62) No chart in reports when admin and word span isn't done
-* [ ] [#49](https://github.com/interpretation-experiment/gistr-app/issues/49) Test timing and indicate in play instructions
+* [x] [#49](https://github.com/interpretation-experiment/gistr-app/issues/49) Test timing and indicate in play instructions
 
 ## Immediate changes after current iteration
 
