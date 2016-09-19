@@ -1,1 +1,1 @@
-This project has moved to https://gitlab.com/wehlutyk/gistr-app/ (to test GitLab). Development happens over there for now, and this wiki is out of date (unless development comes back to GitHub).
+This project has moved to https://gitlab.com/wehlutyk/gistr-app/ (to test GitLab). Development happens over there for now.
