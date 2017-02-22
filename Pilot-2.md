@@ -1,6 +1,8 @@
-# Pilot 2 (based on `gistr@0.7.1`, `spreadr@0.12.0`)
+# Pilot 2
 
-On Prolific Academic.
+Based on `gistr@0.7.1`, `spreadr@0.12.0`.
+
+On 17/12/2016, on Prolific Academic.
 
 ## Lessons
 
