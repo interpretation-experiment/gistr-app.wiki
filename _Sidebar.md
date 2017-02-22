@@ -1,6 +1,6 @@
 ### [[Home]]
 
-### [Gistr @ osf.io](https://osf.io/k7d38/wiki/Home/) (main wiki)
+### [Gistr @ osf.io](https://osf.io/k7d38/wiki/home/) (main wiki)
 
 ### [[Milestones]]
 * [[Development]]
