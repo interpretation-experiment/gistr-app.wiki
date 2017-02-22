@@ -14,6 +14,7 @@ Focused on rewriting the whole frontend in Elm, then on many UI adjustments to d
 * Add possibility for user feedback through an always-available comment box
 * Add spell- and punctuation-checking (US + UK) to the write phase of the experiment, backed by spreadr
 * Add image and text instructions corresponding to spreadr's new jabberwocky mode
+* Force users to go through the complete experiment instructions before starting reformulations
 
 **General improvements**
 
